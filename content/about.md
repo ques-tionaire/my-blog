@@ -9,6 +9,6 @@ draft: false
 **姓名**：伍江林
 **专业**：电气工程及其自动化
 
-{{< figure src="/images/profile.jpg" title="个人照片" >}}
+![个人照片](/my-blog/images/profile.jpg)
 
 我是一名本科生，正在学习 Linux 系统管理、Shell 脚本与 Web 部署。
