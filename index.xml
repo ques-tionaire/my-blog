@@ -21,5 +21,9 @@ Linux 的开发模式也是一场革命：没有集中指挥，依靠互联网�
 三十多年过去，Linux 驱动着绝大多数互联网服务器、几乎全部超级计算机和数十亿部 Android 手机，从路由器、汽车到航天器随处可见。它站在 UNIX 的设计积淀和 GNU 的自由理想之上，借时代浪潮与开放协作，把一个大学生的好奇心变成了整个数字世界的基石。&lt;/p&gt;</description></item><item><title>关于</title><link>https://ques-tionaire.github.io/my-blog/about/</link><pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate><guid>https://ques-tionaire.github.io/my-blog/about/</guid><description>&lt;h2 id="个人简介"&gt;个人简介&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;姓名&lt;/strong&gt;：伍江林
 &lt;strong&gt;专业&lt;/strong&gt;：电气工程及其自动化&lt;/p&gt;
-&lt;p&gt;&lt;img alt="个人照片" loading="lazy" src="https://ques-tionaire.github.io/my-blog/images/profile.jpg"&gt;&lt;/p&gt;
+&lt;figure&gt;
+&lt;img loading="lazy" src="https://ques-tionaire.github.io/my-blog/images/profile.jpg"/&gt; &lt;figcaption&gt;
+个人照片
+&lt;/figcaption&gt;
+&lt;/figure&gt;
 &lt;p&gt;我是一名本科生，正在学习 Linux 系统管理、Shell 脚本与 Web 部署。&lt;/p&gt;</description></item></channel></rss>
